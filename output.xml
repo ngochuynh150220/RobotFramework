@@ -1,0 +1,920 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.8 on win32)" generated="2025-11-14T15:48:35.002520" rpa="false" schemaversion="5">
+<suite id="s1" name="deleteBook" source="C:\Users\ngoc.huynhbao1.HARVEYNASH\OneDrive - NASHTECH\Documents\My_Document\Auto\SD5262_HuynhBaoNgoc_RobotFramework_DemoQA\tests\deleteBook.robot">
+<test id="s1-t1" name="Delete Book Successfully" line="11">
+<kw name="Add and Delete Book">
+<kw name="Navigate to Login Page" owner="login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:35.203828" level="INFO">Opening browser 'Chrome' to base url 'https://demoqa.com/login'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-14T15:48:35.203828" elapsed="12.371840"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:48:35.203828" elapsed="12.372924"/>
+</kw>
+<kw name="Login With Credentials" owner="login">
+<kw name="Wait For Element And Input" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:48:47.577811" elapsed="0.024112"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:47.601923" level="INFO">Typing text 'ngoctest' into text field 'id:userName'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:48:47.601923" elapsed="0.108942"/>
+</kw>
+<arg>${TXT_USERNAME_LOCATOR}</arg>
+<arg>${username}</arg>
+<status status="PASS" start="2025-11-14T15:48:47.577811" elapsed="0.133054"/>
+</kw>
+<kw name="Wait For Element And Input" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:48:47.710865" elapsed="0.019174"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:47.730039" level="INFO">Typing text '!Ngoctest123' into text field 'id:password'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:48:47.730039" elapsed="0.182561"/>
+</kw>
+<arg>${TXT_PASSWORD_LOCATOR}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-11-14T15:48:47.710865" elapsed="0.201735"/>
+</kw>
+<kw name="Scroll To Element" owner="config">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:48:47.913608" elapsed="0.299193"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:48:50.213372" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:48:48.212801" elapsed="2.000571"/>
+</kw>
+<arg>${BTN_LOGIN_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:48:47.912600" elapsed="2.301814"/>
+</kw>
+<kw name="Wait For Element And Click With JS" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:48:50.216406" elapsed="0.035294"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:48:50.251700" elapsed="0.276869"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:48:52.530585" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:48:50.529830" elapsed="2.000755"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:52.548464" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.371")&gt;</msg>
+<var>${element}</var>
+<arg>${locator}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:48:52.531618" elapsed="0.016846"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:52.550505" level="INFO">Executing JavaScript:
+arguments[0].click();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.371")&gt;'</msg>
+<arg>arguments[0].click();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-11-14T15:48:52.549485" elapsed="0.016258"/>
+</kw>
+<arg>${BTN_LOGIN_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:48:50.214414" elapsed="2.352342"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.567072" level="INFO">Slept 5 seconds.</msg>
+<arg>${MEDIUM_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:48:52.566756" elapsed="5.000316"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.568288" level="INFO">Logged in with username: ngoctest</msg>
+<arg>Logged in with username: ${username}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.567072" elapsed="0.001216"/>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2025-11-14T15:48:47.576752" elapsed="9.991536"/>
+</kw>
+<kw name="Verify Login Success" owner="login">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>profile</arg>
+<arg>${EXPLICIT_WAIT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.569425" elapsed="0.011288"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LBL_USERNAME_VALUE_LOCATOR}</arg>
+<arg>${EXPLICIT_WAIT}</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.580713" elapsed="0.010033"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:57.603715" level="INFO">${displayed_username} = ngoctest</msg>
+<var>${displayed_username}</var>
+<arg>${LBL_USERNAME_VALUE_LOCATOR}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.590746" elapsed="0.012969"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${displayed_username}</arg>
+<arg>${username}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.603715" elapsed="0.000000"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.604862" level="INFO">Login verified successful for: ngoctest</msg>
+<arg>Login verified successful for: ${USERNAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.603715" elapsed="0.001147"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:48:57.568288" elapsed="0.036574"/>
+</kw>
+<kw name="Get Token From Browser" owner="login">
+<kw name="Get Cookie" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:57.608141" level="INFO">${cookie_obj} = name=token
+value=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im5nb2N0ZXN0IiwicGFzc3dvcmQiOiIhTmdvY3Rlc3QxMjMiLCJpYXQiOjE3NjMxMTAxMzF9.-tVZR78WJwmo_K5FkZDltuvn49gvo-D7UicSpsKqgW4
+path=/
+domain...</msg>
+<var>${cookie_obj}</var>
+<arg>token</arg>
+<doc>Returns information of cookie with ``name`` as an object.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.604862" elapsed="0.003279"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.609184" level="INFO">${token} = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im5nb2N0ZXN0IiwicGFzc3dvcmQiOiIhTmdvY3Rlc3QxMjMiLCJpYXQiOjE3NjMxMTAxMzF9.-tVZR78WJwmo_K5FkZDltuvn49gvo-D7UicSpsKqgW4</msg>
+<var>${token}</var>
+<arg>${cookie_obj.value}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.609184" elapsed="0.000000"/>
+</kw>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.609184" level="INFO">Length is 169.</msg>
+<arg>${token}</arg>
+<arg>Token not found in cookies</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.609184" elapsed="0.000000"/>
+</kw>
+<return>
+<value>${token}</value>
+<status status="PASS" start="2025-11-14T15:48:57.609184" elapsed="0.000000"/>
+</return>
+<msg time="2025-11-14T15:48:57.610256" level="INFO">${token} = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im5nb2N0ZXN0IiwicGFzc3dvcmQiOiIhTmdvY3Rlc3QxMjMiLCJpYXQiOjE3NjMxMTAxMzF9.-tVZR78WJwmo_K5FkZDltuvn49gvo-D7UicSpsKqgW4</msg>
+<var>${token}</var>
+<status status="PASS" start="2025-11-14T15:48:57.604862" elapsed="0.005394"/>
+</kw>
+<kw name="Get User ID From Browser" owner="login">
+<kw name="Get Cookie" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:48:57.610741" level="INFO">${cookie_obj} = name=userID
+value=f199ce03-fc14-4da6-b8c1-fb445a568830
+path=/
+domain=demoqa.com
+secure=False
+httpOnly=False
+expiry=None
+extra={'sameSite': 'Lax'}
+</msg>
+<var>${cookie_obj}</var>
+<arg>userID</arg>
+<doc>Returns information of cookie with ``name`` as an object.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.610741" level="INFO">${user_id} = f199ce03-fc14-4da6-b8c1-fb445a568830</msg>
+<var>${user_id}</var>
+<arg>${cookie_obj.value}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.000000"/>
+</kw>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2025-11-14T15:48:57.610741" level="INFO">Length is 36.</msg>
+<arg>${user_id}</arg>
+<arg>User ID not found in cookies</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.000000"/>
+</kw>
+<return>
+<value>${user_id}</value>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.000000"/>
+</return>
+<msg time="2025-11-14T15:48:57.610741" level="INFO">${user_id} = f199ce03-fc14-4da6-b8c1-fb445a568830</msg>
+<var>${user_id}</var>
+<status status="PASS" start="2025-11-14T15:48:57.610256" elapsed="0.000485"/>
+</kw>
+<kw name="Get Book ISBN Via API" owner="addBook">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2025-11-14T15:48:57.610741" level="INFO">Creating Session using : alias=bookstore_api, url=https://demoqa.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>bookstore_api</arg>
+<arg>${BASE_URL}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.000000"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2025-11-14T15:48:58.234926" level="INFO">GET Request : url=https://demoqa.com/BookStore/v1/Books 
+ path_url=/BookStore/v1/Books 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2025-11-14T15:48:58.234926" level="INFO">GET Response : url=https://demoqa.com/BookStore/v1/Books 
+ status=200, reason=OK 
+ headers={'Server': 'nginx/1.17.10 (Ubuntu)', 'Date': 'Fri, 14 Nov 2025 08:48:57 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '4514', 'Connection': 'keep-alive', 'X-Powered-By': 'Express', 'ETag': 'W/"11a2-8zfX++QwcgaCjSU6F8JP9fUd1tY"'} 
+ body={"books":[{"isbn":"9781449325862","title":"Git Pocket Guide","subTitle":"A Working Introduction","author":"Richard E. Silverman","publish_date":"2020-06-04T08:48:39.000Z","publisher":"O'Reilly Media","pages":234,"description":"This pocket guide is the perfect on-the-job companion to Git, the distributed version control system. It provides a compact, readable introduction to Git for new users, as well as a reference to common commands and procedures for those of you with Git exp","website":"http://chimera.labs.oreilly.com/books/1230000000561/index.html"},{"isbn":"9781449331818","title":"Learning JavaScript Design Patterns","subTitle":"A JavaScript and jQuery Developer's Guide","author":"Addy Osmani","publish_date":"2020-06-04T09:11:40.000Z","publisher":"O'Reilly Media","pages":254,"description":"With Learning JavaScript Design Patterns, you'll learn how to write beautiful, structured, and maintainable JavaScript by applying classical and modern design patterns to the language. If you want to keep your code efficient, more manageable, and up-to-da","website":"http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/"},{"isbn":"9781449337711","title":"Designing Evolvable Web APIs with ASP.NET","subTitle":"Harnessing the Power of the Web","author":"Glenn Block et al.","publish_date":"2020-06-04T09:12:43.000Z","publisher":"O'Reilly Media","pages":238,"description":"Design and build Web APIs for a broad range of clients—including browsers and mobile devices—that can adapt to change over time. This practical, hands-on guide takes you through the theory and tools you need to build evolvable HTTP services with Microsoft","website":"http://chimera.labs.oreilly.com/books/1234000001708/index.html"},{"isbn":"9781449365035","title":"Speaking JavaScript","subTitle":"An In-Depth Guide for Programmers","author":"Axel Rauschmayer","publish_date":"2014-02-01T00:00:00.000Z","publisher":"O'Reilly Media","pages":460,"description":"Like it or not, JavaScript is everywhere these days-from browser to server to mobile-and now you, too, need to learn the language or dive deeper than you have. This concise book guides you into and through JavaScript, written by a veteran programmer who o","website":"http://speakingjs.com/"},{"isbn":"9781491904244","title":"You Don't Know JS","subTitle":"ES6 &amp; Beyond","author":"Kyle Simpson","publish_date":"2015-12-27T00:00:00.000Z","publisher":"O'Reilly Media","pages":278,"description":"No matter how much experience you have with JavaScript, odds are you don’t fully understand the language. As part of the \\\"You Don’t Know JS\\\" series, this compact guide focuses on new features available in ECMAScript 6 (ES6), the latest version of the st","website":"https://github.com/getify/You-Dont-Know-JS/tree/master/es6%20&amp;%20beyond"},{"isbn":"9781491950296","title":"Programming JavaScript Applications","subTitle":"Robust Web Architecture with Node, HTML5, and Modern JS Libraries","author":"Eric Elliott","publish_date":"2014-07-01T00:00:00.000Z","publisher":"O'Reilly Media","pages":254,"description":"Take advantage of JavaScript's power to build robust web-scale or enterprise applications that are easy to extend and maintain. By applying the design patterns outlined in this practical book, experienced JavaScript developers will learn how to write flex","website":"http://chimera.labs.oreilly.com/books/1234000000262/index.html"},{"isbn":"9781593275846","title":"Eloquent JavaScript, Second Edition","subTitle":"A Modern Introduction to Programming","author":"Marijn Haverbeke","publish_date":"2014-12-14T00:00:00.000Z","publisher":"No Starch Press","pages":472,"description":"JavaScript lies at the heart of almost every modern web application, from social apps to the newest browser-based games. Though simple for beginners to pick up and play with, JavaScript is a flexible, complex language that you can use to build full-scale ","website":"http://eloquentjavascript.net/"},{"isbn":"9781593277574","title":"Understanding ECMAScript 6","subTitle":"The Definitive Guide for JavaScript Developers","author":"Nicholas C. Zakas","publish_date":"2016-09-03T00:00:00.000Z","publisher":"No Starch Press","pages":352,"description":"ECMAScript 6 represents the biggest update to the core of JavaScript in the history of the language. In Understanding ECMAScript 6, expert developer Nicholas C. Zakas provides a complete guide to the object types, syntax, and other exciting changes that E","website":"https://leanpub.com/understandinges6/read"}]} 
+ </msg>
+<msg time="2025-11-14T15:48:58.235996" level="INFO">C:\Users\ngoc.huynhbao1.HARVEYNASH\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'demoqa.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2025-11-14T15:48:58.237053" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>bookstore_api</arg>
+<arg>${BOOK_ENDPOINT}</arg>
+<arg>expected_status=200</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.626312"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-11-14T15:48:58.238148" level="INFO">${books} = [{'isbn': '9781449325862', 'title': 'Git Pocket Guide', 'subTitle': 'A Working Introduction', 'author': 'Richard E. Silverman', 'publish_date': '2020-06-04T08:48:39.000Z', 'publisher': "O'Reilly Media...</msg>
+<var>${books}</var>
+<arg>${response.json()}</arg>
+<arg>books</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.237053" elapsed="0.002234"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-11-14T15:48:58.240381" level="INFO">${title} = Git Pocket Guide</msg>
+<var>${title}</var>
+<arg>${book}</arg>
+<arg>title</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.239287" elapsed="0.001094"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.240381" level="INFO">${match} = False</msg>
+<var>${match}</var>
+<arg>"${bookKeyword}".lower() in "${title}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.240381" elapsed="0.000000"/>
+</kw>
+<if>
+<branch type="IF" condition="${match}">
+<kw name="Get From Dictionary" owner="Collections">
+<var>${isbn}</var>
+<arg>${book}</arg>
+<arg>isbn</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2025-11-14T15:48:58.241479" elapsed="0.000000"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<var>${bookTitle}</var>
+<arg>${book}</arg>
+<arg>title</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="NOT RUN" start="2025-11-14T15:48:58.241479" elapsed="0.000000"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Found book: ${bookTitle} - ISBN: ${isbn}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2025-11-14T15:48:58.241479" elapsed="0.000000"/>
+</kw>
+<return>
+<value>${isbn}</value>
+<status status="NOT RUN" start="2025-11-14T15:48:58.241479" elapsed="0.000000"/>
+</return>
+<status status="NOT RUN" start="2025-11-14T15:48:58.241479" elapsed="0.000000"/>
+</branch>
+<status status="PASS" start="2025-11-14T15:48:58.240381" elapsed="0.001098"/>
+</if>
+<var name="${book}">{'isbn': '9781449325862', 'title': 'Git Pocket Guide', 'subTitle': 'A Working Introduction', 'author': 'Richard E. Silverman', 'publish_date': '2020-06-04T08:48:39.000Z', 'publisher': "O'Reilly Media"...</var>
+<status status="PASS" start="2025-11-14T15:48:58.239287" elapsed="0.002192"/>
+</iter>
+<iter>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-11-14T15:48:58.242579" level="INFO">${title} = Learning JavaScript Design Patterns</msg>
+<var>${title}</var>
+<arg>${book}</arg>
+<arg>title</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.242579" elapsed="0.000000"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.242579" level="INFO">${match} = True</msg>
+<var>${match}</var>
+<arg>"${bookKeyword}".lower() in "${title}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.242579" elapsed="0.000000"/>
+</kw>
+<if>
+<branch type="IF" condition="${match}">
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-11-14T15:48:58.262131" level="INFO">${isbn} = 9781449331818</msg>
+<var>${isbn}</var>
+<arg>${book}</arg>
+<arg>isbn</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.242579" elapsed="0.019552"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2025-11-14T15:48:58.263183" level="INFO">${bookTitle} = Learning JavaScript Design Patterns</msg>
+<var>${bookTitle}</var>
+<arg>${book}</arg>
+<arg>title</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.263183" elapsed="0.000000"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.263183" level="INFO">Found book: Learning JavaScript Design Patterns - ISBN: 9781449331818</msg>
+<arg>Found book: ${bookTitle} - ISBN: ${isbn}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.263183" elapsed="0.000000"/>
+</kw>
+<return>
+<value>${isbn}</value>
+<status status="PASS" start="2025-11-14T15:48:58.263183" elapsed="0.000000"/>
+</return>
+<status status="PASS" start="2025-11-14T15:48:58.242579" elapsed="0.020604"/>
+</branch>
+<status status="PASS" start="2025-11-14T15:48:58.242579" elapsed="0.020604"/>
+</if>
+<var name="${book}">{'isbn': '9781449331818', 'title': 'Learning JavaScript Design Patterns', 'subTitle': "A JavaScript and jQuery Developer's Guide", 'author': 'Addy Osmani', 'publish_date': '2020-06-04T09:11:40.000Z', ...</var>
+<status status="PASS" start="2025-11-14T15:48:58.242579" elapsed="0.020604"/>
+</iter>
+<var>${book}</var>
+<value>@{books}</value>
+<status status="PASS" start="2025-11-14T15:48:58.239287" elapsed="0.024900"/>
+</for>
+<kw name="Fail" owner="BuiltIn">
+<arg>No book found with keyword: ${bookKeyword}</arg>
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="NOT RUN" start="2025-11-14T15:48:58.264187" elapsed="0.000000"/>
+</kw>
+<msg time="2025-11-14T15:48:58.264187" level="INFO">${isbn} = 9781449331818</msg>
+<var>${isbn}</var>
+<arg>${BOOK_TITLE}</arg>
+<status status="PASS" start="2025-11-14T15:48:57.610741" elapsed="0.653446"/>
+</kw>
+<kw name="Add Book Via API" owner="addBook">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.264187" level="INFO">${headers} = {'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im5nb2N0ZXN0IiwicGFzc3dvcmQiOiIhTmdvY3Rlc3QxMjMiLCJpYXQiOjE3NjMxMTAxMzF9.-tVZR78WJwmo_K5FkZDltuvn49gvo-D7UicSpsKqgW4', 'C...</msg>
+<var>${headers}</var>
+<arg>Authorization=Bearer ${token}</arg>
+<arg>Content-Type=application/json</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.264187" elapsed="0.000000"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.264187" level="INFO">${bookList} = []</msg>
+<var>${bookList}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.264187" elapsed="0.000000"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.265414" level="INFO">${bookISBN} = {'isbn': '9781449331818'}</msg>
+<var>${bookISBN}</var>
+<arg>isbn=${isbn}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.264187" elapsed="0.001227"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${bookList}</arg>
+<arg>${bookISBN}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.265414" elapsed="0.000000"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.265414" level="INFO">${payload} = {'userId': 'f199ce03-fc14-4da6-b8c1-fb445a568830', 'collectionOfIsbns': [{'isbn': '9781449331818'}]}</msg>
+<var>${payload}</var>
+<arg>userId=${userId}</arg>
+<arg>collectionOfIsbns=${bookList}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.265414" elapsed="0.000000"/>
+</kw>
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2025-11-14T15:48:58.552302" level="INFO">POST Request : url=https://demoqa.com/BookStore/v1/Books 
+ path_url=/BookStore/v1/Books 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyTmFtZSI6Im5nb2N0ZXN0IiwicGFzc3dvcmQiOiIhTmdvY3Rlc3QxMjMiLCJpYXQiOjE3NjMxMTAxMzF9.-tVZR78WJwmo_K5FkZDltuvn49gvo-D7UicSpsKqgW4', 'Content-Type': 'application/json', 'Content-Length': '100'} 
+ body=b'{"userId": "f199ce03-fc14-4da6-b8c1-fb445a568830", "collectionOfIsbns": [{"isbn": "9781449331818"}]}' 
+ </msg>
+<msg time="2025-11-14T15:48:58.553409" level="INFO">POST Response : url=https://demoqa.com/BookStore/v1/Books 
+ status=201, reason=Created 
+ headers={'Server': 'nginx/1.17.10 (Ubuntu)', 'Date': 'Fri, 14 Nov 2025 08:48:57 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '36', 'Connection': 'keep-alive', 'X-Powered-By': 'Express', 'ETag': 'W/"24-FbIaM8H88wOkWWLNix2cmOmkWT8"'} 
+ body={"books":[{"isbn":"9781449331818"}]} 
+ </msg>
+<msg time="2025-11-14T15:48:58.553409" level="INFO">C:\Users\ngoc.huynhbao1.HARVEYNASH\AppData\Local\Programs\Python\Python312\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'demoqa.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2025-11-14T15:48:58.554517" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<var>${response}</var>
+<arg>bookstore_api</arg>
+<arg>${BOOK_ENDPOINT}</arg>
+<arg>expected_status=201</arg>
+<arg>json=${payload}</arg>
+<arg>headers=${headers}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.265414" elapsed="0.289103"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-14T15:48:58.555626" level="INFO">Book 9781449331818 added to user f199ce03-fc14-4da6-b8c1-fb445a568830</msg>
+<arg>Book ${isbn} added to user ${userId}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.554517" elapsed="0.001109"/>
+</kw>
+<arg>${userId}</arg>
+<arg>${token}</arg>
+<arg>${isbn}</arg>
+<status status="PASS" start="2025-11-14T15:48:58.264187" elapsed="0.291439"/>
+</kw>
+<kw name="Logout" owner="logout">
+<kw name="Scroll To Element" owner="config">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.556720" elapsed="0.291066"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:00.848078" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:48:58.847786" elapsed="2.000292"/>
+</kw>
+<arg>${BTN_LOGOUT_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:48:58.556720" elapsed="2.291358"/>
+</kw>
+<kw name="Wait For Element And Click With JS" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:00.850086" elapsed="0.023499"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:00.873585" elapsed="0.272254"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:03.146167" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:01.145839" elapsed="2.000328"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:03.154582" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.652")&gt;</msg>
+<var>${element}</var>
+<arg>${locator}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.146674" elapsed="0.007908"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:03.155606" level="INFO">Executing JavaScript:
+arguments[0].click();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.652")&gt;'</msg>
+<arg>arguments[0].click();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.155606" elapsed="0.015077"/>
+</kw>
+<arg>${BTN_LOGOUT_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:00.848078" elapsed="2.323601"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:48:58.555626" elapsed="4.616053"/>
+</kw>
+<kw name="Login With Credentials" owner="login">
+<kw name="Wait For Element And Input" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.172843" elapsed="0.019332"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:03.193172" level="INFO">Typing text 'ngoctest' into text field 'id:userName'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.192175" elapsed="0.095892"/>
+</kw>
+<arg>${TXT_USERNAME_LOCATOR}</arg>
+<arg>${username}</arg>
+<status status="PASS" start="2025-11-14T15:49:03.171679" elapsed="0.116388"/>
+</kw>
+<kw name="Wait For Element And Input" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.288067" elapsed="0.024979"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:03.313046" level="INFO">Typing text '!Ngoctest123' into text field 'id:password'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.313046" elapsed="0.162011"/>
+</kw>
+<arg>${TXT_PASSWORD_LOCATOR}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-11-14T15:49:03.288067" elapsed="0.186990"/>
+</kw>
+<kw name="Scroll To Element" owner="config">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.477462" elapsed="0.279607"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:05.757433" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:03.757069" elapsed="2.000364"/>
+</kw>
+<arg>${BTN_LOGIN_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:03.476456" elapsed="2.281580"/>
+</kw>
+<kw name="Wait For Element And Click With JS" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:05.758036" elapsed="0.032999"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:05.791035" elapsed="0.283731"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:08.075149" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:06.074766" elapsed="2.000383"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:08.089881" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.858")&gt;</msg>
+<var>${element}</var>
+<arg>${locator}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:08.075149" elapsed="0.014732"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:08.090721" level="INFO">Executing JavaScript:
+arguments[0].click();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.858")&gt;'</msg>
+<arg>arguments[0].click();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-11-14T15:49:08.090721" elapsed="0.011932"/>
+</kw>
+<arg>${BTN_LOGIN_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:05.758036" elapsed="2.344617"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:13.104707" level="INFO">Slept 5 seconds.</msg>
+<arg>${MEDIUM_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:08.104021" elapsed="5.000686"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-14T15:49:13.104707" level="INFO">Logged in with username: ngoctest</msg>
+<arg>Logged in with username: ${username}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-14T15:49:13.104707" elapsed="0.000000"/>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2025-11-14T15:49:03.171679" elapsed="9.934046"/>
+</kw>
+<kw name="Navigate To Profile Page" owner="profilePage">
+<kw name="Scroll To Element" owner="config">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:13.105725" elapsed="0.285378"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:15.391508" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:13.391103" elapsed="2.000405"/>
+</kw>
+<arg>${BTN_PROFILE_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:13.105725" elapsed="2.285783"/>
+</kw>
+<kw name="Wait For Element And Click With JS" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:15.391508" elapsed="0.013995"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:15.405503" elapsed="0.264700"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:17.670582" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:15.670203" elapsed="2.000379"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:17.678172" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.342")&gt;</msg>
+<var>${element}</var>
+<arg>${locator}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:17.670582" elapsed="0.008634"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:17.679216" level="INFO">Executing JavaScript:
+arguments[0].click();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.342")&gt;'</msg>
+<arg>arguments[0].click();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-11-14T15:49:17.679216" elapsed="0.014336"/>
+</kw>
+<arg>${BTN_PROFILE_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:15.391508" elapsed="2.302044"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:49:13.105725" elapsed="4.587827"/>
+</kw>
+<kw name="Verify Add Book Successfully" owner="addBook">
+<kw name="Scroll To Element" owner="config">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:17.693552" elapsed="0.276582"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:19.970310" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:17.970134" elapsed="2.000176"/>
+</kw>
+<arg>${LBL_RESULT_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:17.693552" elapsed="2.276758"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${LBL_RESULT_LOCATOR}</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2025-11-14T15:49:19.970928" elapsed="0.039536"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:20.033872" level="INFO">${bookName} = Learning JavaScript Design Patterns</msg>
+<var>${bookName}</var>
+<arg>${LBL_bookName_LOCATOR}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.010464" elapsed="0.023408"/>
+</kw>
+<kw name="Convert To Lower Case" owner="String">
+<msg time="2025-11-14T15:49:20.033872" level="INFO">${bookName_lower} = learning javascript design patterns</msg>
+<var>${bookName_lower}</var>
+<arg>${bookName}</arg>
+<doc>Converts string to lower case.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.033872" elapsed="0.000000"/>
+</kw>
+<kw name="Convert To Lower Case" owner="String">
+<msg time="2025-11-14T15:49:20.034925" level="INFO">${keyword_lower} = design</msg>
+<var>${keyword_lower}</var>
+<arg>${bookTitle}</arg>
+<doc>Converts string to lower case.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.033872" elapsed="0.001053"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${bookName_lower}</arg>
+<arg>${keyword_lower}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.034925" elapsed="0.000000"/>
+</kw>
+<arg>${BOOK_TITLE}</arg>
+<status status="PASS" start="2025-11-14T15:49:17.693552" elapsed="2.341373"/>
+</kw>
+<kw name="Delete Book" owner="deleteBook">
+<kw name="Input Book Name" owner="searchBook">
+<kw name="Wait For Element And Input" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.036006" elapsed="0.016675"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:20.052681" level="INFO">Typing text 'Design' into text field 'id:searchBox'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.052681" elapsed="0.069348"/>
+</kw>
+<arg>${TXT_SEARCH_LOCATOR}</arg>
+<arg>${bookName}</arg>
+<status status="PASS" start="2025-11-14T15:49:20.036006" elapsed="0.086023"/>
+</kw>
+<arg>${BOOK_TITLE}</arg>
+<status status="PASS" start="2025-11-14T15:49:20.036006" elapsed="0.086023"/>
+</kw>
+<kw name="Click Delete Button" owner="deleteBook">
+<kw name="Wait For Element And Click With JS" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.123103" elapsed="0.014091"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.137194" elapsed="0.281203"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:22.419058" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:20.418397" elapsed="2.000661"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:22.419058" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.1238")&gt;</msg>
+<var>${element}</var>
+<arg>${locator}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:22.419058" elapsed="0.000000"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:22.435729" level="INFO">Executing JavaScript:
+arguments[0].click();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.1238")&gt;'</msg>
+<arg>arguments[0].click();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-11-14T15:49:22.434971" elapsed="0.022928"/>
+</kw>
+<arg>${BTN_DELETE_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:20.123103" elapsed="2.334796"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:49:20.122029" elapsed="2.335870"/>
+</kw>
+<kw name="Close Alert" owner="deleteBook">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:22.458943" level="INFO">Clicking element 'id:closeSmallModal-ok'.</msg>
+<arg>${BTN_CLOSE_ALERT_LOCATOR}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:22.458943" elapsed="0.099228"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:49:22.458943" elapsed="0.099228"/>
+</kw>
+<kw name="Alert Should Be Present" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:22.559168" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>Book deleted.</arg>
+<arg>ACCEPT</arg>
+<doc>Verifies that an alert is present and by default, accepts it.</doc>
+<status status="PASS" start="2025-11-14T15:49:22.558171" elapsed="1.525343"/>
+</kw>
+<arg>${BOOK_TITLE}</arg>
+<status status="PASS" start="2025-11-14T15:49:20.034925" elapsed="4.048589"/>
+</kw>
+<kw name="Input Book Name" owner="searchBook">
+<kw name="Wait For Element And Input" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:24.085137" elapsed="0.036204"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:24.121341" level="INFO">Typing text 'Design' into text field 'id:searchBox'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:24.121341" elapsed="0.136601"/>
+</kw>
+<arg>${TXT_SEARCH_LOCATOR}</arg>
+<arg>${bookName}</arg>
+<status status="PASS" start="2025-11-14T15:49:24.084564" elapsed="0.174479"/>
+</kw>
+<arg>${BOOK_TITLE}</arg>
+<status status="PASS" start="2025-11-14T15:49:24.083514" elapsed="0.175529"/>
+</kw>
+<kw name="Verify Delete Book Successfully" owner="deleteBook">
+<kw name="Element Should Not Be Visible" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:24.273116" level="INFO">Element 'xpath: //a[text()="Design"]' did not exist.</msg>
+<arg>xpath: //a[text()="${BOOK_TITLE}"]</arg>
+<doc>Verifies that the element identified by ``locator`` is NOT visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:24.259043" elapsed="0.014073"/>
+</kw>
+<arg>${BOOK_TITLE}</arg>
+<status status="PASS" start="2025-11-14T15:49:24.259043" elapsed="0.014073"/>
+</kw>
+<kw name="Logout" owner="logout">
+<kw name="Scroll To Element" owner="config">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:24.274127" elapsed="0.292863"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:26.567366" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:24.566990" elapsed="2.000376"/>
+</kw>
+<arg>${BTN_LOGOUT_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:24.274127" elapsed="2.293239"/>
+</kw>
+<kw name="Wait For Element And Click With JS" owner="config">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-14T15:49:26.567366" elapsed="0.022424"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2025-11-14T15:49:26.589790" elapsed="0.275775"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-14T15:49:28.867308" level="INFO">Slept 2 seconds.</msg>
+<arg>${SHORT_WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-14T15:49:26.865565" elapsed="2.001743"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:28.885703" level="INFO">${element} = &lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.968")&gt;</msg>
+<var>${element}</var>
+<arg>${locator}</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2025-11-14T15:49:28.867308" elapsed="0.018395"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-11-14T15:49:28.886766" level="INFO">Executing JavaScript:
+arguments[0].click();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="d639b7e5d8fde512b6dd0e711a7dc9ef", element="f.C13F990F81C1C24CC79821A7A37E6185.d.243D5C8FA8AABBAD8C578958B09CB038.e.968")&gt;'</msg>
+<arg>arguments[0].click();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${element}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-11-14T15:49:28.885703" elapsed="0.032709"/>
+</kw>
+<arg>${BTN_LOGOUT_LOCATOR}</arg>
+<status status="PASS" start="2025-11-14T15:49:26.567366" elapsed="2.352049"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:49:24.273116" elapsed="4.646299"/>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2025-11-14T15:48:35.203828" elapsed="53.715587"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-14T15:49:28.919933" elapsed="2.311100"/>
+</kw>
+<status status="PASS" start="2025-11-14T15:48:35.203828" elapsed="56.027700"/>
+</test>
+<status status="PASS" start="2025-11-14T15:48:35.003577" elapsed="56.231343"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="deleteBook" id="s1" pass="1" fail="0" skip="0">deleteBook</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-14T15:48:35.196888" level="WARN">Error in file 'C:\Users\ngoc.huynhbao1.HARVEYNASH\OneDrive - NASHTECH\Documents\My_Document\Auto\SD5262_HuynhBaoNgoc_RobotFramework_DemoQA\resource\login.resource' on line 35: The '[Return]' setting is deprecated. Use the 'RETURN' statement instead.</msg>
+<msg time="2025-11-14T15:48:35.196888" level="WARN">Error in file 'C:\Users\ngoc.huynhbao1.HARVEYNASH\OneDrive - NASHTECH\Documents\My_Document\Auto\SD5262_HuynhBaoNgoc_RobotFramework_DemoQA\resource\login.resource' on line 41: The '[Return]' setting is deprecated. Use the 'RETURN' statement instead.</msg>
+</errors>
+</robot>
